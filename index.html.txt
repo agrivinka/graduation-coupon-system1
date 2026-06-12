@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>هدية دفعة التخرج | كود خصم حصري</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Tajawal', 'Cairo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f2b1d 0%, #1a4a2a 100%);
+      min-height: 100vh;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Card الرئيسي */
+    .main-card {
+      background: rgba(255, 255, 255, 0.98);
+      border-radius: 48px 24px 48px 24px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+      backdrop-filter: blur(2px);
+      transition: transform 0.2s ease;
+    }
+
+    /* الهيدر باللوجو */
+    .header {
+      background: linear-gradient(120deg, #f5b042, #f59e0b);
+      padding: 30px 20px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      max-width: 120px;
+      margin-bottom: 15px;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+    }
+
+    .logo-placeholder {
+      background: white;
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 15px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: bold;
+      color: #f59e0b;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      color: white;
+      margin: 10px 0 5px;
+      font-weight: 800;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .subhead {
+      color: #fff8e7;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    /* محتوى النموذج */
+    .form-content {
+      padding: 32px 28px;
+    }
+
+    .description {
+      background: #fef9e6;
+      padding: 18px;
+      border-radius: 28px;
+      margin-bottom: 28px;
+      text-align: center;
+      color: #7c4e1a;
+      font-weight: 500;
+      border-right: 5px solid #f59e0b;
+    }
+
+    .input-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #2d3e2b;
+      font-size: 0.9rem;
+    }
+
+    input {
+      width: 100%;
+      padding: 16px 18px;
+      border: 2px solid #e2e8f0;
+      border-radius: 28px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: all 0.2s;
+      background: #fefefe;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #f59e0b;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(95deg, #0f2b1d, #1e4a2f);
+      color: white;
+      border: none;
+      padding: 16px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: all 0.25s;
+      margin-top: 12px;
+      font-family: inherit;
+      box-shadow: 0 8px 14px rgba(0,0,0,0.1);
+    }
+
+    button:hover {
+      transform: scale(0.98);
+      background: linear-gradient(95deg, #1a402b, #0f2b1d);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    button:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* كود الخصم (Card) */
+    .code-card {
+      background: linear-gradient(145deg, #fef9e6, #fff6e0);
+      border-radius: 40px;
+      padding: 24px 20px;
+      text-align: center;
+      margin-top: 30px;
+      border: 2px solid #ffe2a4;
+      box-shadow: 0 12px 24px -12px rgba(0,0,0,0.2);
+    }
+
+    .code-label {
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: #b87a2a;
+      font-weight: 700;
+    }
+
+    .discount-code {
+      font-family: 'Courier New', 'Monaco', monospace;
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: white;
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 60px;
+      letter-spacing: 2px;
+      margin: 12px 0;
+      color: #1e4a2f;
+      border: 1px solid #ffe0a3;
+      box-shadow: inset 0 0 0 1px white, 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .copy-btn {
+      background: #f59e0b;
+      width: auto;
+      padding: 10px 28px;
+      font-size: 0.9rem;
+      margin-top: 5px;
+      display: inline-block;
+      width: auto;
+      border-radius: 50px;
+    }
+
+    .copy-btn:hover {
+      background: #e68a00;
+    }
+
+    .note {
+      font-size: 0.75rem;
+      color: #7c5c3a;
+      margin-top: 16px;
+      background: #fff1da;
+      padding: 12px;
+      border-radius: 24px;
+    }
+
+    /* رسائل */
+    .message-area {
+      margin: 15px 0 0;
+      padding: 12px;
+      border-radius: 28px;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .success {
+      background: #e0f2e9;
+      color: #155724;
+      border-right: 4px solid #28a745;
+    }
+
+    .error {
+      background: #ffe3e3;
+      color: #a11;
+      border-right: 4px solid #dc3545;
+    }
+
+    .info {
+      background: #e3f0fc;
+      color: #0c5460;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.7rem;
+      color: #e9f5e1;
+    }
+
+    @media (max-width: 500px) {
+      .form-content {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      .discount-code {
+        font-size: 1.4rem;
+        padding: 8px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="main-card">
+    <div class="header">
+      <div class="logo-placeholder">
+        🎓🌾
+      </div>
+      <h1>هدية خاصة لدفعة التخرج 🎓</h1>
+      <div class="subhead">خصم حصري لتكريم مجهودكم</div>
+    </div>
+
+    <div class="form-content">
+      <div class="description">
+        ✨ أدخل بياناتك لتحصل على كود الخصم الخاص بك ✨
+      </div>
+
+      <form id="registerForm">
+        <div class="input-group">
+          <label>👤 الاسم الكامل</label>
+          <input type="text" id="fullName" placeholder="مثال: أحمد محمد علي" required>
+        </div>
+
+        <div class="input-group">
+          <label>📧 البريد الإلكتروني</label>
+          <input type="email" id="email" placeholder="ahmed@example.com" required>
+        </div>
+
+        <div class="input-group">
+          <label>📱 رقم الهاتف</label>
+          <input type="tel" id="phone" placeholder="05xxxxxxxx" required>
+        </div>
+
+        <button type="submit" id="submitBtn">🚀 احصل على كود الخصم 🚀</button>
+      </form>
+
+      <div id="message" class="message-area" style="display: none;"></div>
+      <div id="codeResult"></div>
+    </div>
+  </div>
+  <footer>
+    هذا الكود مرتبط ببريدك الإلكتروني أو رقم هاتفك - استخدمه عند التسجيل في المنصة
+  </footer>
+</div>
+
+<script>
+  // 🔁 استبدل هذا الرابط بالرابط النهائي لتطبيق Google Apps Script
+  const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzJ5mLE9qI3zYFNW0hK02Opz7zvdfhtISVM5CuUMgFOgSvPG5w8HaGHFmEOno-9V1cM9w/exec"; 
+
+  const form = document.getElementById('registerForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const messageDiv = document.getElementById('message');
+  const codeResultDiv = document.getElementById('codeResult');
+
+  function showMessage(text, type) {
+    messageDiv.textContent = text;
+    messageDiv.className = `message-area ${type}`;
+    messageDiv.style.display = 'block';
+    setTimeout(() => {
+      if (type !== 'error') {
+        // نترك الرسائل الناجحة تختفي بعد 5 ثواني، لكن الخطأ يبقى
+        setTimeout(() => {
+          if (messageDiv.style.display === 'block') messageDiv.style.display = 'none';
+        }, 5000);
+      }
+    }, 100);
+  }
+
+  function renderCodeCard(code, isExisting = false) {
+    const existingMsg = isExisting ? '<div style="background:#fff0db; border-radius:20px; padding:6px; margin-bottom:10px;">🔁 لقد حصلت على هذا الكود من قبل 🔁</div>' : '';
+    codeResultDiv.innerHTML = `
+      <div class="code-card">
+        <div class="code-label">🎁 كود الخصم الخاص بك 🎁</div>
+        <div class="discount-code" id="discountCodeText">${code}</div>
+        <button class="copy-btn" id="copyCodeBtn">📋 نسخ الكود 📋</button>
+        ${existingMsg}
+        <div class="note">
+          💡 احتفظ بهذا الكود، وسيتم تفعيل الخصم على حسابك عند التسجيل في المنصة بنفس البريد الإلكتروني أو رقم الهاتف المستخدم هنا.
+        </div>
+      </div>
+    `;
+    const copyBtn = document.getElementById('copyCodeBtn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText(code);
+        copyBtn.textContent = "✅ تم النسخ!";
+        setTimeout(() => copyBtn.textContent = "📋 نسخ الكود 📋", 2000);
+      });
+    }
+    // التمرير للكود
+    codeResultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    // تعطيل الزر أثناء المعالجة
+    submitBtn.disabled = true;
+    submitBtn.textContent = "⏳ جاري المعالجة...";
+    messageDiv.style.display = 'none';
+    codeResultDiv.innerHTML = '';
+
+    const fullName = document.getElementById('fullName').value.trim();
+    const email = document.getElementById('email').value.trim();
+    let phone = document.getElementById('phone').value.trim();
+
+    // تحقق بسيط إضافي للهاتف
+    const phoneRegex = /^[0-9]{10,15}$/;
+    if (!phoneRegex.test(phone.replace(/\s/g, ''))) {
+      showMessage("⚠️ رقم الهاتف يجب أن يحتوي على 10-15 رقماً فقط", "error");
+      submitBtn.disabled = false;
+      submitBtn.textContent = "🚀 احصل على كود الخصم 🚀";
+      return;
+    }
+
+    if (!fullName || !email || !phone) {
+      showMessage("❌ يرجى ملء جميع الحقول", "error");
+      submitBtn.disabled = false;
+      submitBtn.textContent = "🚀 احصل على كود الخصم 🚀";
+      return;
+    }
+
+    try {
+      // استخدام Google Apps Script via fetch (JSONP ليس مطلوبًا، نستخدم POST عادي)
+      const response = await fetch(WEB_APP_URL, {
+        method: 'POST',
+        mode: 'no-cors', // بديل عملي للمشاكل البسيطة لكنه لا يعيد استجابة. لذلك نستخدم استراتيجية أفضل.
+        // الحل الموثوق: لكن no-cors لا يقرأ الرد. لذا سنستخدم cors مع التطبيق النصي المحدث
+      });
+      // في الحقيقة الأفضل استخدام google.script.run غير متاح خارج بيئة GAS. 
+      // لهذا سنقوم بطلب jsonp أو fetch عادي مع تحديد mode 'cors' وإعدادات web app
+    } catch (err) {}
+  });
+  // ملاحظة: بما أن google.script.run متاح فقط داخل iframe من Google، لكننا نريد استدعاء Web App مباشرة.
+  // الطريقة الصحيحة: إرسال بيانات كـ GET أو POST إلى Web App وإرجاع JSON.
+</script>
+
+<!-- سنقوم بإعادة كتابة جزء الجافاسكريبت بشكل يعمل عبر fetch POST عادي -->
+<script>
+  // إلغاء الـ listener السابق واستبداله بالكود الصحيح
+  const realForm = document.getElementById('registerForm');
+  const newSubmitHandler = async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = "⏳ جاري التحقق...";
+    messageDiv.style.display = 'none';
+    codeResultDiv.innerHTML = '';
+
+    const fullName = document.getElementById('fullName').value.trim();
+    const email = document.getElementById('email').value.trim();
+    let phone = document.getElementById('phone').value.trim();
+    const phoneClean = phone.replace(/\s/g, '');
+    if (!/^[0-9]{10,15}$/.test(phoneClean)) {
+      showMessage("📞 رقم الهاتف يجب أن يكون أرقام فقط (10-15 رقم)", "error");
+      submitBtn.disabled = false;
+      submitBtn.textContent = "🚀 احصل على كود الخصم 🚀";
+      return;
+    }
+    if (!fullName || !email || !phoneClean) {
+      showMessage("جميع الحقول مطلوبة", "error");
+      submitBtn.disabled = false;
+      submitBtn.textContent = "🚀 احصل على كود الخصم 🚀";
+      return;
+    }
+
+    try {
+      // إرسال البيانات إلى Web App عبر POST بصيغة JSON
+      const payload = { fullName, email, phone: phoneClean };
+      const response = await fetch(WEB_APP_URL, {
+        method: 'POST',
+        mode: 'cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      
+      if (!response.ok) throw new Error("خطأ في الشبكة");
+      const result = await response.json();
+      
+      if (result.success) {
+        if (result.alreadyExists) {
+          showMessage("🔁 لقد حصلت بالفعل على كود الخصم الخاص بك 🔁", "info");
+        } else {
+          showMessage("🎉 تهانينا! تم التسجيل بنجاح 🎉", "success");
+        }
+        renderCodeCard(result.discountCode, result.alreadyExists);
+      } else {
+        showMessage(result.message || "حدث خطأ، حاول مجدداً", "error");
+      }
+    } catch (error) {
+      console.error(error);
+      showMessage("⚠️ عذراً، حدث خلل في الاتصال. تأكد من اتصالك بالإنترنت وحاول مجدداً", "error");
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "🚀 احصل على كود الخصم 🚀";
+    }
+  };
+  
+  // استبدال حدث النموذج
+  realForm.removeEventListener('submit', form._submitHandler || (() => {}));
+  realForm.addEventListener('submit', newSubmitHandler);
+  window.oldHandler = newSubmitHandler;
+</script>
+</body>
+</html>
